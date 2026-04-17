@@ -1,0 +1,582 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\commands\\login\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\commands\\login\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\dtos\\registerresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\dtos\\registerresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\commands\\refreshtoken\\refreshtokencommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\commands\\refreshtoken\\refreshtokencommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\dtos\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\dtos\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\commands\\register\\registercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\commands\\register\\registercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\commands\\register\\registercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\commands\\register\\registercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\queries\\getemployeebyid\\getemployeebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\queries\\getemployeebyid\\getemployeebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\commands\\update_employee\\updateemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\commands\\update_employee\\updateemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\commands\\create employee\\createemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\commands\\create employee\\createemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\auth\\commands\\refreshtoken\\refreshtokencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\auth\\commands\\refreshtoken\\refreshtokencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\models\\employeemanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\models\\employeemanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\queries\\getemployeebyid\\getemployeebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\queries\\getemployeebyid\\getemployeebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\queries\\get all employees\\getallemployeeshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\queries\\get all employees\\getallemployeeshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\commands\\create employee\\createemployeehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\commands\\create employee\\createemployeehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\commands\\delete employee\\deleteemployeecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\commands\\delete employee\\deleteemployeecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\commands\\update_employee\\updateemployeecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\commands\\update_employee\\updateemployeecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\commands\\delete employee\\deleteemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\commands\\delete employee\\deleteemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|c:\\users\\it\\desktop\\radha\\employeemanagementapiusingcqrs\\employeemanagementapiusingcqrs\\features\\employees\\queries\\get all employees\\getallemployeesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022365F3-52C7-879A-FFFC-AF62502AD218}|EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj|solutionrelative:employeemanagementapiusingcqrs\\features\\employees\\queries\\get all employees\\getallemployeesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:33:13.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T05:56:42.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Login\\LoginCommandHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Login\\LoginCommandHandler.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Login\\LoginCommandHandler.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Login\\LoginCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:01:56.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\LoginResponseDto.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T08:04:49.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:54:25.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RegisterResponseDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RegisterResponseDto.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RegisterResponseDto.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RegisterResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:18:19.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RegisterRequestDto.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:17:40.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RefreshTokenCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs",
+              "ViewState": "AgIAAC8AAAAgMzMzMzMhwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:08:17.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Models\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAoAAADAzMzMzMwUwBQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:47:35.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RefreshTokenRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RefreshTokenRequestDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RefreshTokenRequestDto.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RefreshTokenRequestDto.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\DTOs\\RefreshTokenRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T08:05:45.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Services\\TokenService.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Services\\TokenService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAcwC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T08:10:54.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Services\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Services\\ITokenService.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T08:08:15.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Register\\RegisterCommandHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Register\\RegisterCommandHandler.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Register\\RegisterCommandHandler.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Register\\RegisterCommandHandler.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAmwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:17:10.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterCommand.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Register\\RegisterCommand.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Register\\RegisterCommand.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Register\\RegisterCommand.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\Register\\RegisterCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:16:36.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\appsettings.json",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\appsettings.json",
+              "ViewState": "AgIAAAQAAADAzMzMzMwUwA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T09:40:47.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Program.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Program.cs",
+              "ViewState": "AgIAAEAAAAAwMzMzMzMrwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:40:49.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetEmployeeByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\GetEmployeeById\\GetEmployeeByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\GetEmployeeById\\GetEmployeeByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\GetEmployeeById\\GetEmployeeByIdQueryHandler.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\GetEmployeeById\\GetEmployeeByIdQueryHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA0wBwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:26:27.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateEmployeeCommand.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Update_Employee\\UpdateEmployeeCommand.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Update_Employee\\UpdateEmployeeCommand.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Update_Employee\\UpdateEmployeeCommand.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Update_Employee\\UpdateEmployeeCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:52:06.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateEmployeeCommand.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Create Employee\\CreateEmployeeCommand.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Create Employee\\CreateEmployeeCommand.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Create Employee\\CreateEmployeeCommand.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Create Employee\\CreateEmployeeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:44:03.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RefreshTokenCommand.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\RefreshToken\\RefreshTokenCommand.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\RefreshToken\\RefreshTokenCommand.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\RefreshToken\\RefreshTokenCommand.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Auth\\Commands\\RefreshToken\\RefreshTokenCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:07:26.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Models\\Employee.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:32:36.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmployeeManagementDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Models\\EmployeeManagementDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Models\\EmployeeManagementDbContext.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Models\\EmployeeManagementDbContext.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Models\\EmployeeManagementDbContext.cs",
+              "ViewState": "AgIAAA0AAADAzMzMzMwuwBcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:30:59.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Models\\AppUser.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:47:24.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetEmployeeByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\GetEmployeeById\\GetEmployeeByIdQuery.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\GetEmployeeById\\GetEmployeeByIdQuery.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\GetEmployeeById\\GetEmployeeByIdQuery.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\GetEmployeeById\\GetEmployeeByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:25:48.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmployeeManagementAPIUsingCQRS.csproj",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T09:33:26.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GetAllEmployeesHandler.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\Get All Employees\\GetAllEmployeesHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\Get All Employees\\GetAllEmployeesHandler.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\Get All Employees\\GetAllEmployeesHandler.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\Get All Employees\\GetAllEmployeesHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:51:00.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateEmployeeHandler.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Create Employee\\CreateEmployeeHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Create Employee\\CreateEmployeeHandler.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Create Employee\\CreateEmployeeHandler.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Create Employee\\CreateEmployeeHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:44:35.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T11:38:40.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeleteEmployeeCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Delete Employee\\DeleteEmployeeCommandHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Delete Employee\\DeleteEmployeeCommandHandler.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Delete Employee\\DeleteEmployeeCommandHandler.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Delete Employee\\DeleteEmployeeCommandHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:58:50.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateEmployeeCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Update_Employee\\UpdateEmployeeCommandHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Update_Employee\\UpdateEmployeeCommandHandler.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Update_Employee\\UpdateEmployeeCommandHandler.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Update_Employee\\UpdateEmployeeCommandHandler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:52:54.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\WeatherForecast.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:33:44.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DeleteEmployeeCommand.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Delete Employee\\DeleteEmployeeCommand.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Delete Employee\\DeleteEmployeeCommand.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Delete Employee\\DeleteEmployeeCommand.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Commands\\Delete Employee\\DeleteEmployeeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:58:16.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EmployeeManagementAPIUsingCQRS.http",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.http",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.http",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.http",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-20T11:36:51.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Data\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Data\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Data\\DbConnectionFactory.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Data\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:34:26.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetAllEmployeesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\Get All Employees\\GetAllEmployeesQuery.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\Get All Employees\\GetAllEmployeesQuery.cs",
+              "ToolTip": "C:\\Users\\IT\\Desktop\\Radha\\EmployeeManagementAPIUsingCQRS\\EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\Get All Employees\\GetAllEmployeesQuery.cs",
+              "RelativeToolTip": "EmployeeManagementAPIUsingCQRS\\Features\\Employees\\Queries\\Get All Employees\\GetAllEmployeesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:50:25.997Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
